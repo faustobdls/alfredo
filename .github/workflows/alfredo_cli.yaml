@@ -8,6 +8,7 @@ on:
   pull_request:
     paths:
       - ".github/workflows/alfredo_cli.yaml"
+      - ".github/workflows/release.yaml"
       - "alfredo-source.yaml"
       - "adapters/**"
       - "cli/**"
@@ -24,6 +25,7 @@ on:
       - main
     paths:
       - ".github/workflows/alfredo_cli.yaml"
+      - ".github/workflows/release.yaml"
       - "alfredo-source.yaml"
       - "adapters/**"
       - "cli/**"
