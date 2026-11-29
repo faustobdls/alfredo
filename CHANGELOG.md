@@ -6,12 +6,15 @@ All notable changes to Alfredo are documented in this file. The format follows
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-11-29
+
 ### Added
 
-- Added OpenBot support to the `skills-core` 0.3.4 package, installing
-  Alfredo's portable skills into
-  `~/.agents/skills` or the current project's `.agents/skills` directory with
-  `alfredo setup --openbot`.
+- Added the OpenBot adapter to install Alfredo skills through `alfredo setup --openbot`.
+
+### Maintenance
+
+- Updated CLI dependencies: archive 4.5.2, build_runner 2.16.2, build_version 2.2.1, crypto 3.0.8, and test 1.33.0; updated the Dart setup action to 1.8.2.
 
 ## [1.2.2] - 2026-09-24
 
@@ -303,7 +306,9 @@ All notable changes to Alfredo are documented in this file. The format follows
 - Portable Android engineering skills and the `android-core` package.
 - FastAPI HUD monorepo application and CI workflows.
 
-[Unreleased]: https://github.com/faustobdls/alfredo/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/faustobdls/alfredo/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/faustobdls/alfredo/compare/v1.2.2...v1.3.0
+[1.2.2]: https://github.com/faustobdls/alfredo/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/faustobdls/alfredo/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/faustobdls/alfredo/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/faustobdls/alfredo/compare/v1.0.0...v1.1.0
