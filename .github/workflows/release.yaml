@@ -118,7 +118,7 @@ jobs:
             executable: alfredo
             archive: tar
             extension: tar.gz
-          - runner: macos-14
+          - runner: macos-15
             asset: alfredo-macos-arm64
             executable: alfredo
             archive: tar
