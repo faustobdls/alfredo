@@ -9,7 +9,7 @@ environment:
 dependencies:
   archive: ^4.5.2
   args: ^2.7.0
-  cli_completion: ^0.6.0
+  cli_completion: ^0.7.0
   crypto: ^3.0.8
   mason_logger: ^0.3.6
   path: ^1.9.1
