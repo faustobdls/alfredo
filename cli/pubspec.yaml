@@ -7,7 +7,7 @@ environment:
   sdk: ^3.13.0
 
 dependencies:
-  archive: ^4.7.1
+  archive: ^4.8.3
   args: ^2.7.0
   cli_completion: ^0.7.0
   crypto: ^3.0.8
